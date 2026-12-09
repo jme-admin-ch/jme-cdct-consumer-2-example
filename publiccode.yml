@@ -1,7 +1,7 @@
 publiccodeYmlVersion: 0.4.0
 name: jme-cdct-consumer-2-example
 applicationSuite: JME
-softwareVersion: 12.2.1
+softwareVersion: 12.3.0
 releaseDate: 2026-12-09
 url: "https://github.com/jme-admin-ch/jme-cdct-consumer-2-example.git"
 landingURL: "https://github.com/jme-admin-ch/jme"
